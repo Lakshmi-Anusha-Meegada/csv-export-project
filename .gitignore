@@ -1,0 +1,4 @@
+exports/*.csv
+__pycache__/
+.env
+*.pyc
